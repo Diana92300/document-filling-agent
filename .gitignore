@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Linting
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Client confidential files
+data/input/*
+data/output/*
+data/evaluation/*
+docs/requirements.pdf
+
+# Preserve directory structure
+!data/input/.gitkeep
+!data/output/.gitkeep
+!data/evaluation/.gitkeep
+
+# Recovery checkpoints of interrupted runs
+.checkpoints/
+
+# Logs
+*.log
